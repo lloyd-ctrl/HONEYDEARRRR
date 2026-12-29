@@ -90,3 +90,32 @@ body:has(#surprise:not([hidden]))::before {
   height: 16rem;
   object-fit: cover;
 }
+
+#shade { display: none; }
+#shade:has(+ #letter:not([hidden])) {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+  background: rgba(20,5,40,.4);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+#letter:not([hidden]) {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  z-index: 9;
+  width: min(90vw, 30rem);
+  height: fit-content;
+  max-height: 85vh;
+  overflow-y: auto;
+  transform-origin: top;
+  animation: unfold .9s ease;
+  background: linear-gradient(#ffd9e4 49%, #e8b9cb 50%, #ffd9e4 53%);
+}
+@keyframes unfold {
+  from { transform: perspective(800px) rotateX(-90deg); opacity: 0; }
+  60% { transform: perspective(800px) rotateX(15deg); opacity: 1; }
+  to { transform: perspective(800px) rotateX(0); }
+}
