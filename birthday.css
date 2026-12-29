@@ -10,6 +10,7 @@ h2 { margin: 4rem 0 1rem; color: var(--gold); }
 button { font: inherit; padding: .7rem 1.4rem; border: 0; border-radius: 2rem; background: var(--gold); color: var(--ink); cursor: pointer; margin-top: 2rem; }
 #home { margin: 0 0 2rem; }
 #letter { background: var(--paper); color: var(--ink); padding: 2rem; margin-top: 1.5rem; border-radius: 4px; }
+#letter p { color: black; }
 figure { background: #fff; color: var(--ink); padding: .8rem; margin: 0 0 1.5rem; transform: rotate(-2deg); }
 figure:nth-of-type(even) { transform: rotate(2deg); }
 img { display: block; width: 100%; min-height: 12rem; object-fit: cover; background: var(--paper); }
